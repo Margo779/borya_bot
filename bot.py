@@ -39,9 +39,8 @@ from aiogram.types import (
 from predictions import PAID_PREDICTIONS
 
 # === КОНФИГУРАЦИЯ ===
-BOT_TOKEN = os.environ.get("8820100460:AAEjtJlYGWkHdTJzlRH_DKKepPCC7fToxoc
-")
-CRYPTO_BOT_TOKEN = os.environ.get("628976:AAIXYRrCy4yvfhxmpRfq93K4xlt5nYmL8aP")
+BOT_TOKEN = os.environ.get("BOT_TOKEN")
+CRYPTO_BOT_TOKEN = os.environ.get("CRYPTO_BOT_TOKEN")
 
 # 
 ADMIN_ID = 5562544524  
