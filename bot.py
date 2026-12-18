@@ -40,6 +40,7 @@ from predictions import PAID_PREDICTIONS
 
 # === КОНФИГУРАЦИЯ ===
 BOT_TOKEN = "8820100460:AAGS4-haGYH-W-vg7xHkdrJI3HWcKMPFPqg"
+CRYPTO_BOT_TOKEN = os.environ.get("628976:AAIXYRrCy4yvfhxmpRfq93K4xlt5nYmL8aP")
 CRYPTO_BOT_TOKEN = "628976:AA2wMF2x654qMgbneE74cbBS1RAVyuCJyY9"
 
 # 
